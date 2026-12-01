@@ -4,7 +4,7 @@ La bitácora es el registro cronológico del trabajo. Añade una entrada al fina
 de cada sesión y conserva las anteriores. Escribe datos comprobables y enlaza
 las evidencias útiles; evita frases generales como "he trabajado en Proxmox".
 
-## Sesión 01 - PENDIENTE: FECHA
+## Sesión 01 - 06/10/2026
 
 - Objetivo: iniciar GitHub y la documentación Markdown.
 - Acciones realizadas: crear el repositorio y publicar README, `.gitignore`, ficha inicial y bitácora.
