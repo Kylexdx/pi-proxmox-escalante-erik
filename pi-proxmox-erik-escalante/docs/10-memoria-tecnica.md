@@ -8,21 +8,19 @@ limitaciones que sigan abiertas.
 
 ## Resumen
 
-PENDIENTE: describir en un parrafo que se va a construir, para quien y con que
-resultado esperado. Revisar este resumen al cerrar el proyecto.
+Se construye un laboratorio Proxmox VE dentro de una VM de VirtualBox en el PC de clase, con dos contenedores LXC (`srv-aso` con Samba y `cli-linux`) para el alumno que lo administra. El resultado esperado es un laboratorio que se puede administrar, automatizar con Bash y Ansible, y restaurar desde una copia comprobada. Este resumen se revisará al cerrar el proyecto.
 
 ## Necesidad y objetivos
 
-Necesidad que atiende el laboratorio: PENDIENTE.
+Necesidad que atiende el laboratorio: practicar la administración de un servicio ASO sobre un hipervisor con los recursos limitados de un PC de clase, y demostrar que se puede recuperar.
 
-- Objetivo comprobable 1: PENDIENTE.
-- Objetivo comprobable 2: PENDIENTE.
-- Objetivo comprobable 3: PENDIENTE.
+- Objetivo comprobable 1: el panel de Proxmox es accesible desde el anfitrión y el nodo tiene salida a Internet.
+- Objetivo comprobable 2: `cli-linux` accede a un recurso de `srv-aso` (acceso permitido y otro denegado).
+- Objetivo comprobable 3: una copia real del servicio se restaura y se recupera un dato de prueba.
 
 ## Alcance y criterios de aceptacion
 
-PENDIENTE: indicar que incluye el proyecto, que queda fuera y que pruebas
-permitiran considerar aceptado cada resultado principal.
+Incluye: inventario, diseño de red, instalación de Proxmox en VirtualBox, plantilla Linux, dos contenedores, servicio Samba, dos scripts Bash, un playbook Ansible, copia y restauración, rendimiento y seguridad. Queda fuera: el Proxmox del centro, un clúster y la instalación en un equipo dedicado. Cada resultado se acepta con una prueba guardada en `evidencias/` y explicada en su documento.
 
 ## Modalidad e inventario
 
